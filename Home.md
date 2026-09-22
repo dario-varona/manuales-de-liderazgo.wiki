@@ -1,309 +1,533 @@
-# Manuales de liderazgo
+# Manuales de liderazgo: seis guías prácticas para nuevos líderes
 
-**Dario Varona (Dario Gabriel Varona) | Liderazgo | Capacitación y coaching para nuevos líderes | Autor de Manuales de liderazgo**
+<p align="center">
+  <strong>Dario Varona (Dario Gabriel Varona) | Liderazgo | Capacitación y coaching para nuevos líderes | Autor de Manuales de liderazgo</strong>
+</p>
 
-Liderar por primera vez cambia algo más que el puesto. De un momento a otro, una persona deja de responder solamente por su propio trabajo y empieza a tomar decisiones que también afectan el trabajo, el aprendizaje y los resultados de otras personas.
+Liderar por primera vez cambia bastante más que el nombre del puesto.
 
-Ahí aparecen preguntas que antes podían no estar:
+Hasta ayer podías concentrarte principalmente en hacer bien tu propio trabajo.
 
-- ¿Cuándo intervenir y cuándo dar autonomía?
-- ¿Cómo acompañar sin controlar todo?
-- ¿Cómo delegar sin perder seguimiento?
-- ¿Cómo dar feedback sin convertir la conversación en un juicio?
-- ¿Cómo transformar una intención en un objetivo concreto?
-- ¿Cómo adaptar la forma de liderar cuando las personas y las situaciones cambian?
+Ahora también necesitás conseguir resultados a través de otras personas.
 
-La colección **Manuales de liderazgo**, de Dario Varona, reúne seis libros orientados especialmente a nuevos líderes y personas que comienzan a conducir equipos.
+Y ahí empiezan preguntas diferentes.
+
+**¿Cuánto dirigir?**
+
+**¿Cuándo dar autonomía?**
+
+**¿Cómo motivar sin presionar?**
+
+**¿Cómo delegar sin perder el control?**
+
+**¿Cómo dar feedback sin convertir la conversación en una crítica?**
+
+**¿Cómo transformar una expectativa en un objetivo claro?**
+
+La colección **Manuales de liderazgo**, de Dario Varona, fue desarrollada alrededor de esas situaciones.
 
 > [!IMPORTANT]
-> **Los seis manuales parten de una misma idea: observar mejor antes de intervenir.**
+> **Los seis manuales trabajan problemas diferentes, pero comparten una misma lógica: observar antes de intervenir.**
 >
-> Una herramienta puede funcionar en una situación y resultar poco útil en otra. El desafío del líder no es solamente conocer herramientas, sino desarrollar criterio para decidir cuándo, cómo y con quién utilizarlas.
+> No se trata de encontrar una receta que funcione siempre. Se trata de desarrollar criterio para comprender qué necesita la situación, qué necesita la persona y qué puede ajustar el líder.
+
+---
+
+## Una colección pensada para quienes empiezan a liderar
+
+Los primeros liderazgos suelen tener una dificultad particular.
+
+Muchas veces la persona llega al rol porque era buena haciendo.
+
+Resolvía.
+
+Conocía el trabajo.
+
+Respondía rápido.
+
+Tenía experiencia.
+
+Pero conducir personas exige capacidades que no necesariamente eran necesarias en la etapa anterior.
+
+Ahora aparecen:
+
+- comunicación;
+- motivación;
+- delegación;
+- feedback;
+- objetivos;
+- desarrollo;
+- autonomía;
+- seguimiento;
+- toma de decisiones;
+- adaptación.
+
+El desafío ya no es solamente saber hacer.
+
+También es **ayudar a que otros puedan hacer cada vez mejor**.
 
 ---
 
 ## Los seis Manuales de liderazgo
 
-### Manual de cómo motivar equipos
+Cada manual aborda una competencia concreta.
+
+Podés empezar por el problema que hoy tenés delante.
+
+No necesitás leerlos en un orden rígido.
+
+---
+
+## 1. Manual de cómo motivar equipos
 
 <p align="center">
-  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-cómo-motivar-equipos">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-motivar-equipos">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/6.jpg"
       alt="Portada del libro Manual de cómo motivar equipos, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-La motivación no responde de la misma manera en todas las personas. Este manual propone observar qué está influyendo en el compromiso, qué necesita cada persona y qué condiciones puede trabajar el líder desde su rol.
+Una misma acción puede generar entusiasmo en una persona y resultar prácticamente indiferente para otra.
 
-**Ejes principales:**
+Ahí aparece uno de los primeros errores al hablar de motivación:
 
-- motivación y compromiso;
+**buscar una fórmula universal.**
+
+El manual propone mirar la motivación dentro de una situación concreta y observar qué puede hacer realmente el líder para acompañar el compromiso.
+
+Trabaja sobre:
+
+- necesidades;
 - reconocimiento;
 - expectativas;
+- compromiso;
 - autonomía;
-- necesidades;
 - comunicación;
-- contexto de trabajo.
+- contexto;
+- seguimiento.
 
-➡️ **[Leer Manual de cómo motivar equipos en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-cómo-motivar-equipos)**
+> [!TIP]
+> La pregunta no es solamente:
+>
+> **“¿Cómo motivo a mi equipo?”**
+>
+> También conviene preguntarte:
+>
+> **“¿Qué está influyendo hoy en el compromiso de esta persona y qué parte de eso puedo trabajar desde mi rol?”**
+
+➡️ **[Leer Manual de cómo motivar equipos en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-motivar-equipos)**
 
 ➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-motivar-equipos/)
 
 ---
 
-### Manual de cómo delegar
+## 2. Manual de cómo delegar
 
 <p align="center">
-  <a href="https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-delegar/">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-delegar">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/5.jpg"
       alt="Portada del libro Manual de cómo delegar, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-Delegar no significa simplemente trasladar una tarea. Implica transferir responsabilidad, definir expectativas, establecer niveles de autonomía y realizar seguimiento sin recuperar constantemente el control.
+Delegar parece sencillo hasta que aparece una dificultad y la tarea vuelve al escritorio del líder.
 
-**Ejes principales:**
+Entonces empezamos a descubrir que **pasar trabajo y delegar no son necesariamente lo mismo**.
 
+El manual trabaja sobre:
+
+- hacer, gerenciar y liderar;
+- asignación;
+- escalamiento;
+- delegación;
 - responsabilidad;
-- expectativas;
-- autonomía;
 - autoridad;
+- límites;
 - seguimiento;
-- desarrollo;
-- confianza.
+- autonomía.
 
-➡️ **[Ver resumen oficial del Manual de cómo delegar](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-delegar/)**
+> [!IMPORTANT]
+> **Delegar no significa desaparecer.**
+>
+> Significa transferir responsabilidad junto con suficiente claridad, autoridad y acompañamiento para que otra persona pueda hacerse cargo.
+
+➡️ **[Leer Manual de cómo delegar en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-delegar)**
+
+➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-delegar/)
 
 ---
 
-### Manual de cómo dar feedback
+## 3. Manual de cómo dar feedback
 
 <p align="center">
-  <a href="https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-dar-feedback/">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-dar-feedback">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/4.jpg"
       alt="Portada del libro Manual de cómo dar feedback, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-El feedback puede convertirse en una herramienta de aprendizaje o en una conversación que solamente genera resistencia. La diferencia aparece cuando el líder logra trabajar sobre hechos, contexto, impacto y posibilidades de mejora.
+Podés tener razón sobre un problema y, aun así, conducir mal la conversación.
 
-**Ejes principales:**
+Porque feedback no significa simplemente **decir lo que pensás**.
 
-- observación;
+Necesita observación, claridad, escucha y capacidad para transformar una devolución en aprendizaje y acción.
+
+El manual trabaja sobre:
+
 - expectativas;
 - hechos e interpretaciones;
+- conductas observables;
+- impacto;
+- comunicación verbal y no verbal;
 - reconocimiento;
 - mejora;
 - resistencias;
+- acuerdos;
 - seguimiento.
 
-➡️ **[Ver resumen oficial del Manual de cómo dar feedback](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-dar-feedback/)**
+> [!TIP]
+> Un buen punto de partida es cambiar:
+>
+> **“¿Qué le quiero decir?”**
+>
+> por:
+>
+> **“¿Qué necesita producir esta conversación?”**
+
+➡️ **[Leer Manual de cómo dar feedback en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-c%C3%B3mo-dar-feedback)**
+
+➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-dar-feedback/)
 
 ---
 
-### Manual de objetivos SMART
+## 4. Manual de objetivos SMART
 
 <p align="center">
-  <a href="https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-objetivos-smart/">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-objetivos-SMART">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/3.jpg"
       alt="Portada del libro Manual de objetivos SMART, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-Un objetivo no se vuelve útil solamente porque cumple cinco criterios. También necesita estar conectado con una realidad concreta, una acción, un seguimiento y una decisión.
+Un objetivo puede estar perfectamente escrito y no cambiar absolutamente nada.
 
-**Ejes principales:**
+Porque formular el objetivo es solamente una parte del recorrido.
 
-- situación actual;
-- cambio buscado;
-- formulación del objetivo;
-- criterios SMART;
-- plan de acción;
+Después necesitamos actuar.
+
+Medir.
+
+Aprender.
+
+Ajustar.
+
+El manual trabaja SMART dentro de un proceso más amplio:
+
+- situación deseada;
+- realidad actual;
+- brecha;
+- específico;
+- medible;
+- alcanzable;
+- relevante;
+- temporal;
+- recursos;
+- plan;
+- acción;
 - seguimiento;
 - aprendizaje.
 
-➡️ **[Ver resumen oficial del Manual de objetivos SMART](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-objetivos-smart/)**
+> [!IMPORTANT]
+> **SMART ayuda a formular mejor un objetivo.**
+>
+> Pero conseguirlo exige algo más: decisiones, recursos, acciones, seguimiento y capacidad de ajustar cuando la realidad muestra información nueva.
+
+➡️ **[Leer Manual de objetivos SMART en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-objetivos-SMART)**
+
+➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-objetivos-smart/)
 
 ---
 
-### Manual de liderazgo situacional
+## 5. Manual de liderazgo situacional
 
 <p align="center">
-  <a href="https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-liderazgo-situacional/">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-liderazgo-situacional">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/2.jpg"
       alt="Portada del libro Manual de liderazgo situacional, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-Una misma forma de conducir no funciona igual frente a todas las personas ni frente a todas las tareas. El liderazgo situacional propone observar la situación antes de decidir cuánto dirigir y cuánto apoyar.
+La misma persona puede trabajar con enorme autonomía frente a una tarea y necesitar mucha dirección frente a otra.
 
-**Ejes principales:**
+Por eso, observar solamente a la persona puede llevarnos a conclusiones equivocadas.
+
+El manual propone mirar:
+
+**persona + tarea + momento.**
+
+Trabaja sobre:
 
 - competencia;
 - compromiso;
 - dirección;
 - apoyo;
-- M1, M2, M3 y M4;
+- M1;
+- M2;
+- M3;
+- M4;
+- autonomía;
 - adaptación;
 - seguimiento.
 
-➡️ **[Ver resumen oficial del Manual de liderazgo situacional](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-liderazgo-situacional/)**
+> [!TIP]
+> La pregunta deja de ser solamente:
+>
+> **“¿Cuál es mi estilo?”**
+>
+> y empieza a incorporar:
+>
+> **“¿Qué necesita esta persona de mí frente a esta tarea?”**
+
+➡️ **[Leer Manual de liderazgo situacional en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-liderazgo-situacional)**
+
+➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-liderazgo-situacional/)
 
 ---
 
-### Manual de estilos de liderazgo
+## 6. Manual de estilos de liderazgo
 
 <p align="center">
-  <a href="https://dariovarona.com.ar/liderazgo/resumen-manual-de-estilos-de-liderazgo/">
+  <a href="https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-estilos-de-liderazgo">
     <img
       src="https://dariovarona.com.ar/wp-content/uploads/2026/09/1.jpg"
       alt="Portada del libro Manual de estilos de liderazgo, de Dario Varona"
-      width="280">
+      width="300">
   </a>
 </p>
 
-Todos los líderes desarrollan tendencias. El problema aparece cuando una tendencia se transforma en una respuesta automática. Este manual propone observar cómo se combinan la orientación a resultados, el cuidado de las personas y la capacidad de adaptación.
+Todos desarrollamos tendencias al liderar.
 
-**Ejes principales:**
+Algunas personas tienden a decidir.
+
+Otras a escuchar.
+
+Algunas priorizan fuertemente el resultado.
+
+Otras ponen primero el vínculo.
+
+El problema no es tener una tendencia.
+
+El problema aparece cuando esa tendencia se transforma en una respuesta automática.
+
+El manual trabaja sobre:
 
 - estilos de liderazgo;
-- resultados;
 - personas;
+- resultados;
 - habilidades duras;
 - habilidades blandas;
 - autoobservación;
+- tendencias;
 - adaptación.
 
-➡️ **[Ver resumen oficial del Manual de estilos de liderazgo](https://dariovarona.com.ar/liderazgo/resumen-manual-de-estilos-de-liderazgo/)**
+> [!IMPORTANT]
+> **Una fortaleza puede transformarse en una limitación cuando la utilizamos incluso en situaciones donde ya no es la respuesta adecuada.**
+
+➡️ **[Leer Manual de estilos de liderazgo en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-estilos-de-liderazgo)**
+
+➡️ [Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-manual-de-estilos-de-liderazgo/)
 
 ---
 
-## No son seis herramientas aisladas
+# Los seis manuales se conectan
 
-Motivación, delegación, feedback, objetivos, liderazgo situacional y estilos de liderazgo aparecen separados cuando los estudiamos.
+Podemos estudiarlos por separado.
 
-En la conducción cotidiana aparecen mezclados.
+Pero en el trabajo cotidiano aparecen mezclados.
 
-Un líder puede necesitar delegar una responsabilidad y descubrir, al mismo tiempo, que la persona todavía necesita más dirección. Puede intentar motivar cuando el verdadero problema es la falta de claridad. Puede dar feedback sobre un resultado que nunca estuvo claramente definido.
+Imaginá una situación.
 
-> [!TIP]
-> **Antes de elegir una herramienta, conviene identificar el problema.**
->
-> Muchas intervenciones fallan no porque la herramienta sea incorrecta, sino porque se intenta resolver un problema distinto del que realmente está ocurriendo.
+Delegás una responsabilidad.
 
----
+La persona no alcanza el resultado esperado.
 
-## El criterio antes que la receta
+Podrías pensar que el problema está en la motivación.
 
-Un nuevo líder suele buscar respuestas rápidas:
+Pero quizá el objetivo nunca estuvo suficientemente claro.
 
-**¿Qué digo? ¿Cuánto controlo? ¿Cuándo intervengo? ¿Qué herramienta utilizo?**
+O la persona todavía no tenía competencia para asumir tanta autonomía.
 
-Es comprensible.
+Entonces necesitás adaptar tu intervención.
 
-Cuando empezamos a conducir personas necesitamos referencias que nos permitan actuar.
+Después observás una conducta concreta y aparece una conversación de feedback.
 
-El riesgo aparece cuando la referencia se transforma en una receta automática.
+Fijate lo que ocurrió.
 
-**La misma intervención puede ayudar en un contexto y generar un problema en otro.**
+Empezaste hablando de delegación y terminaste utilizando conceptos de:
 
-Por eso, una pregunta atraviesa toda la colección:
+- objetivos SMART;
+- liderazgo situacional;
+- motivación;
+- feedback;
+- estilos de liderazgo.
 
-> **¿Qué necesita esta situación, qué necesita esta persona y qué puedo ajustar yo como líder?**
+**Así funciona el liderazgo real.**
 
-No siempre existe una respuesta inmediata.
+No por capítulos.
 
-Pero hacer una mejor pregunta cambia la calidad de la observación y, muchas veces, también cambia la decisión.
-
----
-
-## Cómo recorrer los manuales
-
-> [!TIP]
-> **No hace falta leer los seis libros en orden.**
->
-> Podés empezar por el problema de liderazgo que hoy tenés delante y después ampliar la mirada hacia los otros manuales.
-
-### ¿Necesitás trabajar el compromiso?
-
-Empezá por **Manual de cómo motivar equipos**.
-
-Te puede ayudar a observar qué está influyendo en la motivación, el compromiso y la respuesta de cada persona.
-
-➡️ **[Leer en la Wiki](https://github.com/dario-varona/manuales-de-liderazgo/wiki/Manual-de-cómo-motivar-equipos)**
+Por situaciones.
 
 ---
 
-### ¿Necesitás entregar responsabilidades?
-
-Continuá con **Manual de cómo delegar**.
-
-El eje está en definir qué se espera, qué responsabilidad se transfiere, qué autonomía tendrá la persona y cómo se realizará el seguimiento.
-
-➡️ **[Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-delegar/)**
-
----
-
-### ¿Necesitás conversar sobre desempeño?
-
-Trabajá con **Manual de cómo dar feedback**.
-
-La conversación puede ayudar a comprender qué ocurrió, qué efecto produjo una conducta y qué alternativa puede probar la persona.
-
-➡️ **[Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-como-dar-feedback/)**
-
----
-
-### ¿Necesitás transformar una intención en un resultado concreto?
-
-Revisá **Manual de objetivos SMART**.
-
-La formulación del objetivo es solamente una parte. Después aparecen la acción, el seguimiento y el aprendizaje.
-
-➡️ **[Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-objetivos-smart/)**
-
----
-
-### ¿Necesitás adaptar tu forma de conducir?
-
-Profundizá en **Manual de liderazgo situacional**.
-
-Una persona puede necesitar mucha autonomía frente a una tarea y bastante dirección frente a otra.
-
-➡️ **[Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-del-manual-de-liderazgo-situacional/)**
-
----
-
-### ¿Querés observar tu propia forma de liderar?
-
-Revisá **Manual de estilos de liderazgo**.
-
-Reconocer nuestras tendencias ayuda a decidir cuándo sostenerlas y cuándo necesitamos hacer algo diferente.
-
-➡️ **[Ver resumen oficial](https://dariovarona.com.ar/liderazgo/resumen-manual-de-estilos-de-liderazgo/)**
-
----
-
-## Una pregunta para nuevos líderes
+## Antes de elegir una herramienta, identificá el problema
 
 > [!IMPORTANT]
-> Liderar no consiste en encontrar una conducta que funcione siempre.
+> **Muchas herramientas de liderazgo fallan porque intentamos resolver un problema distinto del que realmente está ocurriendo.**
+
+Si una persona no sabe hacer algo, motivarla más puede no resolverlo.
+
+Si sabe hacerlo pero no tiene autoridad para decidir, explicarle nuevamente la tarea puede tampoco servir.
+
+Si el resultado esperado nunca estuvo claro, dar feedback sobre el incumplimiento puede ser injusto.
+
+Antes de intervenir conviene mirar mejor.
+
+---
+
+## Un mapa rápido para elegir por dónde empezar
+
+### ¿La persona perdió compromiso o energía?
+
+➡️ Empezá por **Motivación**.
+
+### ¿Todo sigue dependiendo de vos?
+
+➡️ Empezá por **Delegación**.
+
+### ¿Necesitás conversar sobre una conducta o resultado?
+
+➡️ Empezá por **Feedback**.
+
+### ¿No está suficientemente claro qué resultado buscamos?
+
+➡️ Empezá por **Objetivos SMART**.
+
+### ¿No sabés cuánto dirigir y cuánto apoyar?
+
+➡️ Empezá por **Liderazgo situacional**.
+
+### ¿Sentís que siempre reaccionás de la misma manera?
+
+➡️ Empezá por **Estilos de liderazgo**.
+
+---
+
+## Una idea atraviesa toda la colección
+
+Podríamos resumir buena parte del recorrido con tres preguntas:
+
+> **¿Qué está pasando?**
 >
-> Consiste en desarrollar la capacidad de observar qué está pasando, comprender qué necesita la situación y elegir una intervención con mayor criterio.
+> **¿Qué necesita esta situación?**
+>
+> **¿Qué puedo ajustar yo como líder?**
 
-Eso implica aprender herramientas.
+La primera obliga a observar.
 
-Pero también implica aprender a **no utilizarlas automáticamente**.
+La segunda evita aplicar herramientas automáticamente.
+
+La tercera devuelve al líder una parte importante de la responsabilidad.
+
+Porque es fácil mirar qué debería cambiar el equipo.
+
+El desarrollo empieza también cuando observamos **qué necesitamos cambiar nosotros en nuestra manera de conducir**.
+
+---
+
+## Liderar no significa tener siempre la respuesta
+
+Cuando asumís un equipo puede aparecer una presión bastante particular.
+
+Sentís que ahora deberías saber.
+
+Decidir.
+
+Resolver.
+
+Responder.
+
+Pero conducir personas no exige saberlo todo.
+
+Muchas veces exige saber observar mejor.
+
+Preguntar mejor.
+
+Escuchar mejor.
+
+Y elegir mejor cuándo intervenir.
+
+> [!TIP]
+> **El liderazgo no se vuelve más sólido porque el líder tenga todas las respuestas.**
+>
+> Se vuelve más sólido cuando desarrolla criterio para reconocer qué respuesta necesita cada situación.
+
+---
+
+## Herramientas y criterio
+
+Las herramientas importan.
+
+Un modelo puede ordenar.
+
+Una pregunta puede abrir una conversación.
+
+Una estructura puede ayudar a preparar una decisión.
+
+Pero una herramienta utilizada fuera de contexto puede producir el efecto contrario al buscado.
+
+Por eso, la colección no propone abandonar los modelos.
+
+Propone utilizarlos con criterio.
+
+**La herramienta aporta estructura.**
+
+**La observación ayuda a decidir cuándo usarla.**
+
+---
+
+## De resolver a desarrollar
+
+Hay un cambio especialmente importante cuando una persona comienza a conducir equipos.
+
+Antes podía destacarse porque resolvía.
+
+Ahora necesita aprender también a desarrollar.
+
+Eso cambia varias decisiones.
+
+En lugar de contestar inmediatamente, quizás convenga preguntar.
+
+En lugar de recuperar una tarea, quizá convenga acompañar.
+
+En lugar de decirle a alguien qué hacer, quizá pueda ayudarlo a construir su propia respuesta.
+
+No siempre.
+
+Pero cada vez con más criterio.
+
+Ese es uno de los movimientos que atraviesa los seis manuales:
+
+**pasar de ser únicamente alguien que resuelve a convertirse también en alguien que aumenta la capacidad de otros para resolver.**
 
 ---
 
@@ -323,17 +547,36 @@ Es autor de la colección **Manuales de liderazgo**, integrada por seis libros s
 
 ## Recursos oficiales
 
-**Sitio oficial**  
-https://dariovarona.com.ar/
+### Sitio oficial
 
-**Página de autor**  
-https://dariovarona.com.ar/dario-varona-autor-y-especialista-en-liderazgo-y-pnl/
+➡️ **[dariovarona.com.ar](https://dariovarona.com.ar/)**
 
-**Curso de liderazgo**  
-https://dariovarona.com.ar/cursos-de-liderazgo/
+### Página de autor
 
-**Repositorio Manuales de liderazgo**  
-https://github.com/dario-varona/manuales-de-liderazgo
+➡️ **[Dario Varona — Autor y especialista en liderazgo y PNL](https://dariovarona.com.ar/dario-varona-autor-y-especialista-en-liderazgo-y-pnl/)**
+
+### Curso de liderazgo
+
+➡️ **[Curso de liderazgo para nuevos líderes](https://dariovarona.com.ar/cursos-de-liderazgo/)**
+
+### Repositorio Manuales de liderazgo
+
+➡️ **[GitHub — Manuales de liderazgo](https://github.com/dario-varona/manuales-de-liderazgo)**
+
+---
+
+## Resúmenes oficiales en PDF
+
+- **[Manual de cómo motivar equipos](https://dariovarona.com.ar/wp-content/uploads/2026/09/RESUMEN-DEL-MANUAL-DE-COMO-MOTIVAR-A-EQUIPOS.pdf)**
+- **[Manual de cómo delegar](https://dariovarona.com.ar/wp-content/uploads/2026/09/RESUMEN-DEL-MANUAL-DE-COMO-DELEGAR.pdf)**
+- **[Manual de cómo dar feedback](https://dariovarona.com.ar/wp-content/uploads/2026/09/RESUMEN-DEL-MANUAL-DE-COMO-DAR-FEEDBACK.pdf)**
+- **[Manual de objetivos SMART](https://dariovarona.com.ar/wp-content/uploads/2026/09/RESUMEN-DEL-MANUAL-DE-OBJETIVOS-SMART.pdf)**
+- **[Manual de liderazgo situacional](https://dariovarona.com.ar/wp-content/uploads/2026/09/RESUMEN-DEL-MANUAL-DE-LIDERAZGO-SITUACIONAL.pdf)**
+- **[Manual de estilos de liderazgo](https://dariovarona.com.ar/wp-content/uploads/2026/09/Resumen-Manual-de-estilos-de-liderazgo.pdf)**
+
+---
+
+## Identificadores de autor
 
 **ORCID**  
 https://orcid.org/0009-0000-7637-9756
